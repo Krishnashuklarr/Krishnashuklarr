@@ -52,6 +52,9 @@ AI/ML Engineer • Deep Learning Enthusiast • Backend Developer
 
 # 🌟 Featured Projects
 
+### 🚀 FINTRIX – AI-Powered Credit Intelligence Platform
+Alternative credit scoring platform leveraging Machine Learning, Explainable AI (SHAP), fraud analytics, and financial behavior modeling to assess MSMEs and New-to-Credit borrowers.
+
 ### 🛰️ Space Debris Collision Prediction System
 Machine Learning system for satellite tracking, orbital simulation, and collision-risk prediction using orbital trajectory data.
 
@@ -60,9 +63,6 @@ Deep Learning framework achieving 95.9% reconstruction improvement using denoisi
 
 ### 🎙️ NOVA AI Assistant
 Voice-controlled AI assistant powered by LLMs, speech recognition, Flask, and Python.
-
-### 💳 Credit Default Predictor
-Machine Learning model for credit-risk assessment and financial analytics.
 
 ---
 
@@ -94,10 +94,10 @@ Machine Learning model for credit-risk assessment and financial analytics.
 # 🏆 Achievements
 
 - 🏅 Sponsorship Head, Aaruush'25
-- 🤖 Developed multiple AI/ML projects across healthcare, finance, and space technology
-- 🚀 Built end-to-end Machine Learning and Deep Learning pipelines
+- 🚀 Built FINTRIX, an AI-powered alternative credit intelligence platform
+- 🤖 Developed AI/ML solutions across finance, healthcare, and space technology
+- 🧠 Built end-to-end Machine Learning and Deep Learning pipelines
 - ☕ Strong Java, DSA, and Backend Development skills
-
 ---
 
 # 🤝 Connect With Me
