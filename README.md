@@ -115,11 +115,6 @@ Machine Learning model for credit-risk assessment and financial analytics.
 <img src="https://img.shields.io/badge/LeetCode-orange?style=for-the-badge&logo=leetcode"/>
 </a>
 
-<a href="https://www.hackerrank.com/">
-<img src="https://img.shields.io/badge/HackerRank-green?style=for-the-badge&logo=hackerrank"/>
-</a>
-</p>
-
 ---
 
 <p align="center">
