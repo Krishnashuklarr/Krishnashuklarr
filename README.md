@@ -1,3 +1,7 @@
+<p align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4facfe,100:00f2fe&height=220&section=header&text=Krishna%20Kumar%20Shukla&fontSize=45&fontColor=ffffff&animation=fadeIn"/>
+</p>
+
 <h1 align="center">Hi 👋, I'm Krishna Kumar Shukla</h1>
 
 <h3 align="center">
@@ -8,9 +12,13 @@ AI/ML Engineer • Deep Learning Enthusiast • Backend Developer
 🎓 B.Tech CSE @ SRM Institute of Science and Technology (2023–2027)
 </p>
 
+<p align="center">
+<img src="https://komarev.com/ghpvc/?username=Krishnashuklarr&label=Profile%20Views&color=0e75b6&style=flat" />
+</p>
+
 ---
 
-## 🚀 About Me
+# 🚀 About Me
 
 - 🧠 Passionate about Artificial Intelligence and Deep Learning
 - 🤖 Building Machine Learning and LLM-powered applications
@@ -20,7 +28,7 @@ AI/ML Engineer • Deep Learning Enthusiast • Backend Developer
 
 ---
 
-## 🎯 Focus Areas
+# 🎯 Focus Areas
 
 - Deep Learning
 - Machine Learning
@@ -31,45 +39,89 @@ AI/ML Engineer • Deep Learning Enthusiast • Backend Developer
 
 ---
 
-## 🌟 Featured Projects
+# 🎯 Current Goals
+
+- 🚀 Mastering DSA & Competitive Programming
+- 🧠 Building Production-Ready Deep Learning Systems
+- 🛰️ Exploring Space Technology & AI Applications
+- 🎙️ Developing LLM-Powered Applications
+- 🤝 Open Source Contributions
+- 📚 Research & Publications
+
+---
+
+# 🌟 Featured Projects
 
 ### 🛰️ Space Debris Collision Prediction System
-Machine learning system for orbital simulation, satellite tracking, and collision-risk prediction.
+Machine Learning system for satellite tracking, orbital simulation, and collision-risk prediction using orbital trajectory data.
 
-### 🩺 PPG Signal Reconstruction using SQA-DAE
-Deep learning framework achieving 95.9% reconstruction improvement on noisy physiological signals.
+### 🩺 PPG Signal Reconstruction using SQA-DAE Framework
+Deep Learning framework achieving 95.9% reconstruction improvement using denoising autoencoders and signal quality assessment.
 
 ### 🎙️ NOVA AI Assistant
-Voice-controlled AI assistant powered by LLMs, speech recognition, and Flask.
+Voice-controlled AI assistant powered by LLMs, speech recognition, Flask, and Python.
 
-### 💳 Credit Default Prediction
-Machine learning model for credit-risk assessment and financial analytics.
-
----
-
-## 🛠️ Languages & Tools
-
-### Languages
-Java • Python • SQL • JavaScript
-
-### AI / ML
-TensorFlow • Scikit-Learn • XGBoost • Pandas • NumPy
-
-### Backend
-Flask • FastAPI • REST APIs • MySQL
-
-### Tools
-Docker • Git • GitHub • VS Code • GCP • Azure
+### 💳 Credit Default Predictor
+Machine Learning model for credit-risk assessment and financial analytics.
 
 ---
 
-## 📫 Connect With Me
+# 🛠️ Languages & Tools
 
-- LinkedIn: www.linkedin.com/in/krishna-kumar-shukla-8362b2291
-- GitHub: github.com/Krishnashuklarr
-- LeetCode: https://leetcode.com/u/krishna_7044/
-- Email:krishnashu06.india@gmail.com
+<p align="center">
+<img src="https://skillicons.dev/icons?i=java,python,js,mysql,flask,fastapi,docker,git,github,tensorflow,vscode,gcp,azure" />
+</p>
 
 ---
 
+# 📊 GitHub Analytics
+
+<p align="center">
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Krishnashuklarr&show_icons=true&theme=tokyonight"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Krishnashuklarr&layout=compact&theme=tokyonight"/>
+</p>
+
+---
+
+# 🔥 Contribution Streak
+
+<p align="center">
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Krishnashuklarr&theme=tokyonight"/>
+</p>
+
+---
+
+# 🏆 Achievements
+
+- 🏅 Sponsorship Head, Aaruush'25
+- 🤖 Developed multiple AI/ML projects across healthcare, finance, and space technology
+- 🚀 Built end-to-end Machine Learning and Deep Learning pipelines
+- ☕ Strong Java, DSA, and Backend Development skills
+
+---
+
+# 🤝 Connect With Me
+
+<p align="center">
+<a href="https://www.linkedin.com/in/krishna-kumar-shukla-8362b2291">
+<img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin"/>
+</a>
+
+<a href="mailto:YOUR_EMAIL_HERE">
+<img src="https://img.shields.io/badge/Gmail-red?style=for-the-badge&logo=gmail"/>
+</a>
+
+<a href="https://leetcode.com/">
+<img src="https://img.shields.io/badge/LeetCode-orange?style=for-the-badge&logo=leetcode"/>
+</a>
+
+<a href="https://www.hackerrank.com/">
+<img src="https://img.shields.io/badge/HackerRank-green?style=for-the-badge&logo=hackerrank"/>
+</a>
+</p>
+
+---
+
+<p align="center">
 ⭐ Always learning, building, and exploring new technologies.
+</p>
